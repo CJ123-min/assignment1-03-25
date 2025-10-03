@@ -1,0 +1,250 @@
+.sidebar {
+  height: 100vh;
+  width: 200px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  background-color: #026fdb;
+  padding-top: 20px;
+  color: #fff;
+}
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+  text-align: center;
+}
+
+.sidebar ul li {
+  padding: 10px 0;
+}
+
+.sidebar ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 15px;  
+  display: inline-block;
+  border-radius: 5px;
+  transition: all 0.3s ease
+}
+
+.sidebar ul li a:hover {
+  background-color: #ecf5ff;
+  transform: scale(1.05); /* slightly enlarge on hover */
+  color: #2f19bd; /* optional: change text color on hover */
+}
+
+body{
+  background-image: url(image/abtmebg.jpg);
+  background-blend-mode: overlay;
+}
+
+.content {
+  margin-left: 200px;
+  padding: 20px;
+}
+
+.container1{
+  text-align: justify;
+  line-height: 1.6;
+}
+.side-image{
+  display: block;     
+  margin-bottom: 15px; 
+  width: 180px;        
+  border-radius: 8px; 
+  transition: all 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+}
+.side-image:hover{
+transform: translateY(-5px) scale(1.03); 
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2); 
+}
+
+.text-paragraphs p {
+  margin: 0 0 10px 0;
+}
+.text-paragraphs b{
+  transition: all 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+}
+
+.text-paragraphs b:hover{
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.text-paragraphs p strong {
+  text-decoration-color: #000000;
+  transition: all 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+}
+
+.text-paragraphs p a{
+  text-decoration: none;
+  color: #000000;
+}
+ 
+.text-paragraphs p a:visited{
+  color: #000000;
+}
+
+
+.text-paragraphs p strong:hover{
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.content1{
+  margin-left: 200px;
+  padding: 40px 20px 20px 20px;
+}
+
+.content1 h1 {
+  margin: 0 0 20px 0;
+  margin-left: 10px;
+}
+
+.text-section {
+  display: flex;
+  flex-direction: column;
+}
+.wai{
+  margin-left: 170px;
+}
+
+.content2 {
+  margin-left: 200px;  
+  padding: 20px;       
+}
+
+.intro2 {
+  margin-bottom: 30px; 
+}
+
+.text-columns {
+  display: flex;      
+  column-gap: 20px;    
+}
+
+.column {
+  flex: 1;             
+  background-color: #f9f9f9; 
+  padding: 15px;
+  border-radius: 5px;
+  transition: all 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+}
+
+.column h3 {
+  margin-top: 0;
+}
+
+.column:hover {
+  background-color: #d78e2e;
+  transform: translateY(-5px) scale(1.03); 
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2); 
+}
+
+/*gms*/
+
+.content3{
+  margin-left:220px;
+}
+.game-fold {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+/* Summary (image) */
+.game-fold summary {
+  list-style: none;
+  cursor: pointer;
+  flex-shrink: 0; /* keep image size fixed */
+}
+
+.game-fold summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Image hover effect */
+.gmsimg {
+  width: 400px;
+  height: 230px;
+  display: block;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.game-fold summary:hover .gmsimg {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Paragraphs container */
+.game-text {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(-20px);
+  background-color: #026fdb81;
+  border-radius: 8px;
+  padding: 0 10px;
+  transition: max-height 0.6s ease, opacity 0.6s ease, transform 0.6s ease, padding 0.6s ease;
+  flex: 1; /* takes remaining horizontal space */
+}
+
+/* Open state: slide in beside image */
+.game-fold[open] .game-text {
+  max-height: 1000px; /* adjust for content */
+  opacity: 1;
+  transform: translateY(0);
+  padding: 10px;
+}
+
+/*hbbby*/
+
+.content4{
+  margin-left: 220px;
+  margin-right: 20px;
+}
+
+.hbbyp{
+  margin-bottom: 50px;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;  /* space between rows */
+}
+
+.row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.row.reverse {
+  flex-direction: row-reverse;  /* flips image + text order */
+}
+
+.text {
+  flex: 1;
+  padding: 20px;
+}
+
+.image {
+  flex: 1;
+  text-align: center;
+}
+
+.image img {
+  max-width: 100%;
+  border-radius: 10px;
+}
